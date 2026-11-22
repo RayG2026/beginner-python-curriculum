@@ -31,7 +31,7 @@ if lunch == "no" and water == "no":
 # Otherwise, print "In range."
 number = int(input("Enter a number: "))
 
-if not (1 <= number <= 10):
+if number < 1 or number > 10:
     print("Out of range.")
 else:
     print("In range.")
