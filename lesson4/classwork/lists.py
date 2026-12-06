@@ -42,3 +42,4 @@ print("After sort:", colors)
 
 colors.reverse() # Reverse the order of the list
 print("After reverse:", colors)
+
